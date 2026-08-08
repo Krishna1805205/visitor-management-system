@@ -1,0 +1,7 @@
+commands => 
+
+1.  docker compose -f docker-compose.prod.yml --env-file .env.production build
+2.  docker compose -f docker-compose.prod.yml --env-file .env.production up -d
+3. docker exec -it backend_vms_prod sh
+4. npx prisma migrate deploy
+5. npx prisma db seed
